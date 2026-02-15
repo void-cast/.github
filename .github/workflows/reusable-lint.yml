@@ -1,0 +1,39 @@
+# Reusable Lint Workflow (Stub)
+#
+# Call this from other repos:
+#   jobs:
+#     lint:
+#       uses: void-cast/.github/.github/workflows/reusable-lint.yml@main
+#       with:
+#         working-directory: '.'
+
+name: Reusable Lint
+
+on:
+  workflow_call:
+    inputs:
+      working-directory:
+        description: 'Directory to run linting in'
+        required: false
+        type: string
+        default: '.'
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ inputs.working-directory }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # TODO: Add linting steps specific to your tech stack.
+      # Examples:
+      #   - name: Run ESLint
+      #     run: npx eslint .
+      #   - name: Run dotnet format
+      #     run: dotnet format --verify-no-changes
+      - name: Placeholder
+        run: echo "Add your lint steps here"

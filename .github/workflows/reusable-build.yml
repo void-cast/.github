@@ -1,0 +1,39 @@
+# Reusable Build Workflow (Stub)
+#
+# Call this from other repos:
+#   jobs:
+#     build:
+#       uses: void-cast/.github/.github/workflows/reusable-build.yml@main
+#       with:
+#         working-directory: '.'
+
+name: Reusable Build
+
+on:
+  workflow_call:
+    inputs:
+      working-directory:
+        description: 'Directory to run the build in'
+        required: false
+        type: string
+        default: '.'
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ inputs.working-directory }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # TODO: Add build steps specific to your tech stack.
+      # Examples:
+      #   - name: Build with dotnet
+      #     run: dotnet build --configuration Release
+      #   - name: Build with npm
+      #     run: npm ci && npm run build
+      - name: Placeholder
+        run: echo "Add your build steps here"
