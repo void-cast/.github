@@ -1,0 +1,88 @@
+name: 🔍 Discovery
+description: Research or investigation to answer an open design question, explore a design space, or gather information needed for a decision
+labels: ["discovery"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A discovery produces **a recommendation and supporting evidence**, not implementation. The deliverable is a findings document that enables a design decision to be made with confidence.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question to Answer
+      description: What specific question or uncertainty does this discovery address? What decision is blocked without this answer?
+      placeholder: "We need to understand [topic] in order to decide [decision]."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context & Motivation
+      description: Why does this question matter now? What downstream work depends on the answer?
+      placeholder: |
+        e.g.,
+        - The gambit scoring model (D2) depends on understanding real MMO role priorities
+        - Default preset ladders cannot be authored without this inventory
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Boundaries
+      description: What is in scope for this investigation? What is explicitly excluded?
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: What concrete artifacts will this discovery produce?
+      placeholder: |
+        e.g.,
+        - Written findings document with recommendation
+        - Decision matrix comparing alternatives
+        - Reference data set or taxonomy
+        - Prototype or proof-of-concept (if applicable)
+    validations:
+      required: true
+
+  - type: textarea
+    id: method
+    attributes:
+      label: Investigation Method
+      description: How will you approach answering this question?
+      placeholder: |
+        e.g.,
+        - Inventory existing systems (WoW, FFXIV, GW2)
+        - Analyse pros/cons of each approach
+        - Build a lightweight prototype to compare options
+        - Interview subject-matter experts
+    validations:
+      required: false
+
+  - type: input
+    id: timebox
+    attributes:
+      label: Time Box
+      description: Maximum time allocated to this investigation.
+      placeholder: e.g., 3 days, 1 week
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Links to GDD sections, prior art, related issues, or reference material.
+    validations:
+      required: false
