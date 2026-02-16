@@ -33,7 +33,8 @@
 
 <!-- List prototypes, benchmarks, diagrams, or other artifacts. Link to files in this PR. -->
 
-- 
+<!-- - prototype: link/to/file -->
+<!-- - benchmark results: link/to/file -->
 
 ### Recommendation
 
@@ -49,10 +50,10 @@
 
 <!-- What tasks, issues, or decisions should be created based on these findings? -->
 
-- 
+<!-- - Task/issue description -->
 
 ### Open Questions
 
 <!-- Anything unresolved that needs further investigation or team discussion? -->
 
-- 
+<!-- - Open question or unresolved item -->
