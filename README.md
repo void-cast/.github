@@ -13,8 +13,8 @@ This repository contains organization-level defaults for the [Void Cast](https:/
 | `SUPPORT.md` | How to get help |
 | `FUNDING.yml` | Sponsorship / funding configuration |
 | `LICENSE` | Default license (Proprietary) |
-| `.github/ISSUE_TEMPLATE/` | Default issue templates for all repos |
-| `.github/PULL_REQUEST_TEMPLATE.md` | Default pull request template |
+| `.github/ISSUE_TEMPLATE/` | Default issue templates (bug report, feature request, tech spike) |
+| `.github/PULL_REQUEST_TEMPLATE/` | PR templates (default, tech spike) |
 | `.github/workflows/` | Reusable workflow stubs |
 | `actions/` | Organization-specific composite actions |
 

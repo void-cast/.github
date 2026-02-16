@@ -1,0 +1,101 @@
+name: 🔬 Tech Spike
+description: Time-boxed investigation to validate feasibility, evaluate architecture, or benchmark performance
+labels: ["spike"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A spike produces **knowledge, not production code**. The deliverable is a findings report and a go/no-go recommendation. Code produced is prototype/throwaway.
+
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis / Goal
+      description: What are you trying to prove or disprove? What question does this spike answer?
+      placeholder: "We believe that [approach] can achieve [goal] within [constraint]."
+    validations:
+      required: true
+
+  - type: input
+    id: timebox
+    attributes:
+      label: Time Box
+      description: Maximum time allocated to this spike.
+      placeholder: e.g., 3 days, 1 week
+    validations:
+      required: true
+
+  - type: textarea
+    id: performance-budget
+    attributes:
+      label: Performance Budget
+      description: Target performance constraints this spike must validate against (if applicable).
+      placeholder: |
+        e.g.,
+        - <0.5ms per agent tick at 30 active agents
+        - <2ms total for gambit evaluation across 30 agents with 20 gambits each
+        - <10% of frame budget at 60 FPS
+    validations:
+      required: false
+
+  - type: textarea
+    id: success-criteria
+    attributes:
+      label: Success Criteria
+      description: What specific, measurable outcomes determine if this spike passes or fails?
+      placeholder: |
+        e.g.,
+        - All unit tests pass for the 3-phase action lifecycle
+        - Performance stays within budget under load
+        - Edge cases (queue overflow, cancel mid-charge) are handled deterministically
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Boundaries
+      description: What is in scope for this spike? What is explicitly excluded?
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: contracts
+    attributes:
+      label: Contracts to Author
+      description: |
+        What interfaces, structs, or data contracts does this spike expect to define?
+        These are authored independently by this spike — not shared upfront. They will inform the post-spike reconciliation phase.
+      placeholder: |
+        e.g.,
+        - IAgent (minimal surface needed for this system)
+        - IActionQueue (enqueue, peek, cancel semantics)
+        - ActionState struct (phase, elapsed, target)
+    validations:
+      required: false
+
+  - type: textarea
+    id: test-plan
+    attributes:
+      label: Test Plan
+      description: How will you validate the spike's findings? Include unit tests, benchmarks, stress tests, etc.
+      placeholder: |
+        - Unit tests for core logic
+        - Benchmark: N agents × M iterations, measure P95 latency
+        - Stress test: edge cases (concurrent access, overflow, etc.)
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Links to TDD sections, reference material, diagrams, prior art, or related spikes.
+    validations:
+      required: false
